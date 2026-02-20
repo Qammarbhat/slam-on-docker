@@ -1,0 +1,42 @@
+# MCU Mock Container
+# Base: ARM64 Ubuntu 22.04
+# Purpose: Simulate microcontroller receiving actuation commands
+
+FROM arm64v8/ubuntu:22.04
+
+# Avoid interactive prompts during build
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Set working directory
+WORKDIR /app
+
+# Install Python and basic tools
+RUN apt-get update && apt-get install -y \
+    python3 \
+    python3-pip \
+    vim \
+    nano \
+    net-tools \
+    iputils-ping \
+    && rm -rf /var/lib/apt/lists/*
+
+# Upgrade pip
+RUN pip3 install --upgrade pip
+
+# Environment variables
+ENV DEVICE_NAME=mcu-mock
+ENV COMMAND_PORT=5002
+ENV PYTHONUNBUFFERED=1
+
+# Create log directory
+RUN mkdir -p /var/log
+
+# Copy MCU mock listener script
+COPY mcu_mock_listener.py /app/mcu_mock_listener.py
+RUN chmod +x /app/mcu_mock_listener.py
+
+# Expose port for receiving commands
+EXPOSE 5002
+
+# Run the MCU listener
+CMD ["python3", "/app/mcu_mock_listener.py"]

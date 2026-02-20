@@ -1,0 +1,64 @@
+# Jetson Orin Nano Super Simulation Container
+# Base: ARM64 Ubuntu 22.04
+# Purpose: Run SLAM pipeline (Feature Extraction, Pose Estimation, Loop Closure, Bundle Adjustment)
+
+FROM arm64v8/ubuntu:22.04
+
+# Avoid interactive prompts during build
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Set working directory
+WORKDIR /app
+
+# Install essential packages
+RUN apt-get update && apt-get install -y \
+    python3 \
+    python3-pip \
+    python3-dev \
+    build-essential \
+    cmake \
+    git \
+    wget \
+    curl \
+    vim \
+    nano \
+    net-tools \
+    iputils-ping \
+    htop \
+    && rm -rf /var/lib/apt/lists/*
+
+# Upgrade pip
+RUN pip3 install --upgrade pip
+
+# Install common Python packages for SLAM/robotics
+RUN pip3 install --no-cache-dir \
+    numpy \
+    scipy \
+    opencv-python-headless \
+    matplotlib \
+    pyyaml \
+    tqdm
+
+# Environment variables
+ENV DEVICE_NAME=jetson-orin-nano-super
+ENV SLAM_OUTPUT_PORT=5000
+ENV PYTHONUNBUFFERED=1
+
+# Create directories for SLAM code
+RUN mkdir -p /app/slam /app/logs /app/data
+
+# Copy any SLAM code (will be mounted as volume)
+# COPY ./slam /app/slam
+
+# Expose port for SLAM output
+EXPOSE 5000
+
+# Default command - can be overridden by docker-compose
+CMD ["bash", "-c", "echo '=== Jetson Orin Nano Super SLAM Container ===' && \
+    echo 'Architecture:' $(uname -m) && \
+    echo 'Memory:' && free -h && \
+    echo 'Python version:' $(python3 --version) && \
+    echo '' && \
+    echo 'Container ready. Mount your SLAM code to /app/slam' && \
+    echo 'Waiting for SLAM deployment...' && \
+    tail -f /dev/null"]

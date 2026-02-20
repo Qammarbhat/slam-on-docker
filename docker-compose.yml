@@ -1,0 +1,127 @@
+services:
+  # =============================================================================
+  # Jetson Orin Nano Super Simulation Container
+  # Runs: SLAM pipeline (Feature Extraction, Pose Estimation, Loop Closure, Bundle Adjustment)
+  # =============================================================================
+  jetson-sim:
+    build:
+      context: .
+      dockerfile: Dockerfile.jetson
+    image: jetson-sim:latest
+    container_name: jetson-sim
+    platform: linux/arm64
+    
+    # Jetson Orin Nano Super 8GB resource constraints
+    deploy:
+      resources:
+        limits:
+          cpus: '6'
+          memory: 7G
+        reservations:
+          memory: 7G
+    
+    # Environment variables
+    environment:
+      - DEVICE_NAME=jetson-orin-nano-super
+      - SLAM_OUTPUT_PORT=5000
+      - PI_HOST=pi-sim
+      - PI_PORT=5001
+    
+    networks:
+      - usv-network
+    
+    # Mount point for your SLAM code
+    volumes:
+      - ./jetson-code:/app/slam
+    
+    # Restart policy
+    restart: unless-stopped
+
+  # =============================================================================
+  # Raspberry Pi 4 Simulation Container
+  # Runs: Path planning, Mission planning, Data relay to MCU
+  # =============================================================================
+  pi-sim:
+    build:
+      context: .
+      dockerfile: Dockerfile.pi
+    image: pi-sim:latest
+    container_name: pi-sim
+    platform: linux/arm64
+    
+    # Raspberry Pi 4 (4GB) resource constraints
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 3.5G
+        reservations:
+          memory: 3.5G
+    
+    # Environment variables
+    environment:
+      - DEVICE_NAME=raspberry-pi-4
+      - PLANNING_INPUT_PORT=5001
+      - MCU_HOST=mcu-mock
+      - MCU_PORT=5002
+    
+    networks:
+      - usv-network
+    
+    # Mount point for your planning code
+    volumes:
+      - ./pi-code:/app/planning
+    
+    # Depends on Jetson being up first
+    depends_on:
+      - jetson-sim
+    
+    restart: unless-stopped
+
+  # =============================================================================
+  # MCU Mock Container
+  # Simulates: Microcontroller that receives commands and controls actuators
+  # =============================================================================
+  mcu-mock:
+    build:
+      context: .
+      dockerfile: Dockerfile.mcu
+    image: mcu-mock:latest
+    container_name: mcu-mock
+    platform: linux/arm64
+    
+    # Lightweight - MCU doesn't need much resources
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 512M
+    
+    environment:
+      - DEVICE_NAME=mcu-mock
+      - COMMAND_PORT=5002
+    
+    # The Dockerfile CMD will run the Python listener automatically
+    
+    networks:
+      - usv-network
+    
+    # Mount point for command logs
+    volumes:
+      - ./mcu-logs:/var/log
+    
+    depends_on:
+      - pi-sim
+    
+    restart: unless-stopped
+
+# =============================================================================
+# Virtual Network - Simulates Ethernet connections between devices
+# =============================================================================
+networks:
+  usv-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
+          gateway: 172.20.0.1

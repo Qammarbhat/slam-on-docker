@@ -1,0 +1,4 @@
+2026-02-20 09:04:22,637 - MCU - INFO - === MCU Mock Listener Starting ===
+2026-02-20 09:04:22,641 - MCU - INFO - Listening on 0.0.0.0:5002
+2026-02-20 09:04:22,641 - MCU - INFO - Waiting for actuation commands from Raspberry Pi...
+2026-02-20 09:04:22,644 - MCU - INFO - MCU Mock ready and listening on port 5002
