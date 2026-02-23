@@ -1,0 +1,4012 @@
+{
+  "run_id": "20260223_055301",
+  "stages": {
+    "0": {
+      "feature_extraction": {
+        "scan_id": 0,
+        "elapsed": 0.13464045524597168,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.55859375
+      },
+      "pose_estimation": {
+        "scan_id": 0,
+        "elapsed": 0.10773444175720215,
+        "pose": {
+          "x": 1.2292982148626508,
+          "y": 0.6593043848224945,
+          "theta": -0.3313412296673876
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.55859375
+      },
+      "loop_closure": {
+        "scan_id": 0,
+        "elapsed": 0.1025547981262207,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 9.8,
+        "cpu_end": 0.0,
+        "memory_mb": 33.55859375
+      },
+      "bundle_adjustment": {
+        "scan_id": 0,
+        "elapsed": 0.10571742057800293,
+        "poses_optimized": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.62109375
+      },
+      "total_time": 0.45064711570739746
+    },
+    "1": {
+      "feature_extraction": {
+        "scan_id": 1,
+        "elapsed": 0.13640213012695312,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.6953125
+      },
+      "pose_estimation": {
+        "scan_id": 1,
+        "elapsed": 0.103790283203125,
+        "pose": {
+          "x": -0.3460082008165864,
+          "y": -0.6410729874940995,
+          "theta": -1.1299999927287412
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.7578125
+      },
+      "loop_closure": {
+        "scan_id": 1,
+        "elapsed": 0.10626435279846191,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 1,
+        "elapsed": 0.10736894607543945,
+        "poses_optimized": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 106.9,
+        "memory_mb": 33.765625
+      },
+      "total_time": 0.4538257122039795
+    },
+    "2": {
+      "feature_extraction": {
+        "scan_id": 2,
+        "elapsed": 0.2377762794494629,
+        "features_extracted": 1000,
+        "cpu_start": 9.4,
+        "cpu_end": 0.0,
+        "memory_mb": 33.765625
+      },
+      "pose_estimation": {
+        "scan_id": 2,
+        "elapsed": 0.10618805885314941,
+        "pose": {
+          "x": 0.6529804212156934,
+          "y": -2.547729801513008,
+          "theta": -0.5852867075978602
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.765625
+      },
+      "loop_closure": {
+        "scan_id": 2,
+        "elapsed": 0.10132241249084473,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.765625
+      },
+      "bundle_adjustment": {
+        "scan_id": 2,
+        "elapsed": 0.10308098793029785,
+        "poses_optimized": 3,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.765625
+      },
+      "total_time": 0.5483677387237549
+    },
+    "3": {
+      "feature_extraction": {
+        "scan_id": 3,
+        "elapsed": 0.1397562026977539,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76953125
+      },
+      "pose_estimation": {
+        "scan_id": 3,
+        "elapsed": 0.10329580307006836,
+        "pose": {
+          "x": 0.48773331206653137,
+          "y": 1.0189806382313111,
+          "theta": -1.2679728762579638
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76953125
+      },
+      "loop_closure": {
+        "scan_id": 3,
+        "elapsed": 0.10349893569946289,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76953125
+      },
+      "bundle_adjustment": {
+        "scan_id": 3,
+        "elapsed": 0.10502934455871582,
+        "poses_optimized": 4,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76953125
+      },
+      "total_time": 0.451580286026001
+    },
+    "4": {
+      "feature_extraction": {
+        "scan_id": 4,
+        "elapsed": 0.14051318168640137,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76953125
+      },
+      "pose_estimation": {
+        "scan_id": 4,
+        "elapsed": 0.11603665351867676,
+        "pose": {
+          "x": 0.7896735862148297,
+          "y": 1.4851681684245959,
+          "theta": 0.8838711643361106
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.76953125
+      },
+      "loop_closure": {
+        "scan_id": 4,
+        "elapsed": 0.1054983139038086,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.7734375
+      },
+      "bundle_adjustment": {
+        "scan_id": 4,
+        "elapsed": 0.10474967956542969,
+        "poses_optimized": 5,
+        "cpu_start": 9.6,
+        "cpu_end": 0.0,
+        "memory_mb": 33.7734375
+      },
+      "total_time": 0.4667978286743164
+    },
+    "5": {
+      "feature_extraction": {
+        "scan_id": 5,
+        "elapsed": 0.1280808448791504,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.7734375
+      },
+      "pose_estimation": {
+        "scan_id": 5,
+        "elapsed": 0.10727214813232422,
+        "pose": {
+          "x": 0.2096985367564308,
+          "y": 1.4833756320578135,
+          "theta": -1.4515813810112996
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78125
+      },
+      "loop_closure": {
+        "scan_id": 5,
+        "elapsed": 0.10324788093566895,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78125
+      },
+      "bundle_adjustment": {
+        "scan_id": 5,
+        "elapsed": 0.10399389266967773,
+        "poses_optimized": 6,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78125
+      },
+      "total_time": 0.4425947666168213
+    },
+    "6": {
+      "feature_extraction": {
+        "scan_id": 6,
+        "elapsed": 0.14455747604370117,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78515625
+      },
+      "pose_estimation": {
+        "scan_id": 6,
+        "elapsed": 0.10618352890014648,
+        "pose": {
+          "x": 0.02016529213022394,
+          "y": 0.7849493579316313,
+          "theta": 0.1354976718832557
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78515625
+      },
+      "loop_closure": {
+        "scan_id": 6,
+        "elapsed": 0.10262107849121094,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78515625
+      },
+      "bundle_adjustment": {
+        "scan_id": 6,
+        "elapsed": 0.10274267196655273,
+        "poses_optimized": 7,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.78515625
+      },
+      "total_time": 0.45610475540161133
+    },
+    "7": {
+      "feature_extraction": {
+        "scan_id": 7,
+        "elapsed": 0.14376497268676758,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.79296875
+      },
+      "pose_estimation": {
+        "scan_id": 7,
+        "elapsed": 0.10716557502746582,
+        "pose": {
+          "x": -0.0796833596358349,
+          "y": -0.25785665542585684,
+          "theta": 0.1135979392415508
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.796875
+      },
+      "loop_closure": {
+        "scan_id": 7,
+        "elapsed": 0.10351371765136719,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.796875
+      },
+      "bundle_adjustment": {
+        "scan_id": 7,
+        "elapsed": 0.10302472114562988,
+        "poses_optimized": 8,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.796875
+      },
+      "total_time": 0.45746898651123047
+    },
+    "8": {
+      "feature_extraction": {
+        "scan_id": 8,
+        "elapsed": 0.13970088958740234,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80078125
+      },
+      "pose_estimation": {
+        "scan_id": 8,
+        "elapsed": 0.10261988639831543,
+        "pose": {
+          "x": 0.3241436212178721,
+          "y": 0.04360024869715781,
+          "theta": 0.5195112131191569
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80078125
+      },
+      "loop_closure": {
+        "scan_id": 8,
+        "elapsed": 0.10633063316345215,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80078125
+      },
+      "bundle_adjustment": {
+        "scan_id": 8,
+        "elapsed": 0.10297441482543945,
+        "poses_optimized": 9,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80078125
+      },
+      "total_time": 0.4516258239746094
+    },
+    "9": {
+      "feature_extraction": {
+        "scan_id": 9,
+        "elapsed": 0.13475441932678223,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80859375
+      },
+      "pose_estimation": {
+        "scan_id": 9,
+        "elapsed": 0.10782647132873535,
+        "pose": {
+          "x": -0.9196987025455492,
+          "y": -0.011921983905178707,
+          "theta": -0.18278929987870984
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80859375
+      },
+      "loop_closure": {
+        "scan_id": 9,
+        "elapsed": 0.10687541961669922,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80859375
+      },
+      "bundle_adjustment": {
+        "scan_id": 9,
+        "elapsed": 0.10164737701416016,
+        "poses_optimized": 10,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.80859375
+      },
+      "total_time": 0.45110368728637695
+    },
+    "10": {
+      "feature_extraction": {
+        "scan_id": 10,
+        "elapsed": 0.13158750534057617,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.81640625
+      },
+      "pose_estimation": {
+        "scan_id": 10,
+        "elapsed": 0.10431885719299316,
+        "pose": {
+          "x": 0.7657874608558094,
+          "y": -0.32385172914532034,
+          "theta": 0.028662198071619162
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.81640625
+      },
+      "loop_closure": {
+        "scan_id": 10,
+        "elapsed": 0.10352158546447754,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.81640625
+      },
+      "bundle_adjustment": {
+        "scan_id": 10,
+        "elapsed": 0.10210371017456055,
+        "poses_optimized": 11,
+        "cpu_start": 9.9,
+        "cpu_end": 0.0,
+        "memory_mb": 33.81640625
+      },
+      "total_time": 0.4415316581726074
+    },
+    "11": {
+      "feature_extraction": {
+        "scan_id": 11,
+        "elapsed": 0.14151597023010254,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 9.5,
+        "memory_mb": 33.82421875
+      },
+      "pose_estimation": {
+        "scan_id": 11,
+        "elapsed": 0.10703849792480469,
+        "pose": {
+          "x": 0.9433441591367686,
+          "y": 0.663875269663903,
+          "theta": -0.2137655782207942
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.82421875
+      },
+      "loop_closure": {
+        "scan_id": 11,
+        "elapsed": 0.1007537841796875,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.82421875
+      },
+      "bundle_adjustment": {
+        "scan_id": 11,
+        "elapsed": 0.10070562362670898,
+        "poses_optimized": 12,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.82421875
+      },
+      "total_time": 0.4500138759613037
+    },
+    "12": {
+      "feature_extraction": {
+        "scan_id": 12,
+        "elapsed": 0.13602566719055176,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "pose_estimation": {
+        "scan_id": 12,
+        "elapsed": 0.10313010215759277,
+        "pose": {
+          "x": -0.34447854630322544,
+          "y": -0.009735522215723047,
+          "theta": -1.15168268608725
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "loop_closure": {
+        "scan_id": 12,
+        "elapsed": 0.1057577133178711,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "bundle_adjustment": {
+        "scan_id": 12,
+        "elapsed": 0.10107064247131348,
+        "poses_optimized": 13,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "total_time": 0.4459841251373291
+    },
+    "13": {
+      "feature_extraction": {
+        "scan_id": 13,
+        "elapsed": 0.14212441444396973,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "pose_estimation": {
+        "scan_id": 13,
+        "elapsed": 0.10743927955627441,
+        "pose": {
+          "x": 0.4884250224983823,
+          "y": -1.347674199520593,
+          "theta": 0.06078774664550905
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "loop_closure": {
+        "scan_id": 13,
+        "elapsed": 0.1030280590057373,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "bundle_adjustment": {
+        "scan_id": 13,
+        "elapsed": 0.1040337085723877,
+        "poses_optimized": 14,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "total_time": 0.45662546157836914
+    },
+    "14": {
+      "feature_extraction": {
+        "scan_id": 14,
+        "elapsed": 0.12697577476501465,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "pose_estimation": {
+        "scan_id": 14,
+        "elapsed": 0.10721468925476074,
+        "pose": {
+          "x": -0.3668822182022762,
+          "y": -0.07158720957554597,
+          "theta": -1.6173711844185554
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "loop_closure": {
+        "scan_id": 14,
+        "elapsed": 0.10387325286865234,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "bundle_adjustment": {
+        "scan_id": 14,
+        "elapsed": 0.10548853874206543,
+        "poses_optimized": 15,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "total_time": 0.44355225563049316
+    },
+    "15": {
+      "feature_extraction": {
+        "scan_id": 15,
+        "elapsed": 0.12706446647644043,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "pose_estimation": {
+        "scan_id": 15,
+        "elapsed": 0.10308265686035156,
+        "pose": {
+          "x": 0.16942419911165235,
+          "y": -0.535078001266294,
+          "theta": -1.7193075738794943
+        },
+        "cpu_start": 9.8,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "loop_closure": {
+        "scan_id": 15,
+        "elapsed": 0.10360288619995117,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "bundle_adjustment": {
+        "scan_id": 15,
+        "elapsed": 0.10326242446899414,
+        "poses_optimized": 16,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "total_time": 0.4370124340057373
+    },
+    "16": {
+      "feature_extraction": {
+        "scan_id": 16,
+        "elapsed": 0.14197945594787598,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84375
+      },
+      "pose_estimation": {
+        "scan_id": 16,
+        "elapsed": 0.10297799110412598,
+        "pose": {
+          "x": -0.26404810234047355,
+          "y": 0.09203438108523085,
+          "theta": -2.3265272906053465
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "loop_closure": {
+        "scan_id": 16,
+        "elapsed": 0.10483217239379883,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "bundle_adjustment": {
+        "scan_id": 16,
+        "elapsed": 0.10389971733093262,
+        "poses_optimized": 17,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "total_time": 0.4536893367767334
+    },
+    "17": {
+      "feature_extraction": {
+        "scan_id": 17,
+        "elapsed": 0.1389923095703125,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "pose_estimation": {
+        "scan_id": 17,
+        "elapsed": 0.1051025390625,
+        "pose": {
+          "x": 0.9018487358429933,
+          "y": -1.682867605639158,
+          "theta": 0.39043845370685987
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "loop_closure": {
+        "scan_id": 17,
+        "elapsed": 0.1040654182434082,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "bundle_adjustment": {
+        "scan_id": 17,
+        "elapsed": 0.10383415222167969,
+        "poses_optimized": 18,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "total_time": 0.4519944190979004
+    },
+    "18": {
+      "feature_extraction": {
+        "scan_id": 18,
+        "elapsed": 0.13436222076416016,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "pose_estimation": {
+        "scan_id": 18,
+        "elapsed": 0.10412216186523438,
+        "pose": {
+          "x": -0.6089546090025992,
+          "y": 0.7970528052158202,
+          "theta": -1.7790439197680021
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "loop_closure": {
+        "scan_id": 18,
+        "elapsed": 0.10283398628234863,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "bundle_adjustment": {
+        "scan_id": 18,
+        "elapsed": 0.10306620597839355,
+        "poses_optimized": 19,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "total_time": 0.4443845748901367
+    },
+    "19": {
+      "feature_extraction": {
+        "scan_id": 19,
+        "elapsed": 0.14207220077514648,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "pose_estimation": {
+        "scan_id": 19,
+        "elapsed": 0.1049957275390625,
+        "pose": {
+          "x": 0.8856167841748049,
+          "y": -0.14119195650042127,
+          "theta": 0.15456761596235818
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "loop_closure": {
+        "scan_id": 19,
+        "elapsed": 0.10618114471435547,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "bundle_adjustment": {
+        "scan_id": 19,
+        "elapsed": 0.10671710968017578,
+        "poses_optimized": 20,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.84765625
+      },
+      "total_time": 0.45996618270874023
+    },
+    "20": {
+      "feature_extraction": {
+        "scan_id": 20,
+        "elapsed": 0.14234137535095215,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "pose_estimation": {
+        "scan_id": 20,
+        "elapsed": 0.10569167137145996,
+        "pose": {
+          "x": -0.7285015923651625,
+          "y": 0.9130905724996158,
+          "theta": -2.468295603047503
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "loop_closure": {
+        "scan_id": 20,
+        "elapsed": 0.10298562049865723,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 9.8,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "bundle_adjustment": {
+        "scan_id": 20,
+        "elapsed": 0.10356283187866211,
+        "poses_optimized": 21,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "total_time": 0.45458149909973145
+    },
+    "21": {
+      "feature_extraction": {
+        "scan_id": 21,
+        "elapsed": 0.142350435256958,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "pose_estimation": {
+        "scan_id": 21,
+        "elapsed": 0.10375428199768066,
+        "pose": {
+          "x": -0.1332446383433102,
+          "y": -0.4404537992902286,
+          "theta": -0.08358395725790023
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "loop_closure": {
+        "scan_id": 21,
+        "elapsed": 0.10576868057250977,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "bundle_adjustment": {
+        "scan_id": 21,
+        "elapsed": 0.10801172256469727,
+        "poses_optimized": 22,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8515625
+      },
+      "total_time": 0.4598851203918457
+    },
+    "22": {
+      "feature_extraction": {
+        "scan_id": 22,
+        "elapsed": 0.14526724815368652,
+        "features_extracted": 1000,
+        "cpu_start": 9.8,
+        "cpu_end": 0.0,
+        "memory_mb": 33.86328125
+      },
+      "pose_estimation": {
+        "scan_id": 22,
+        "elapsed": 0.10940289497375488,
+        "pose": {
+          "x": -0.2068716285881047,
+          "y": 0.221849271714217,
+          "theta": 0.3743410552267158
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.86328125
+      },
+      "loop_closure": {
+        "scan_id": 22,
+        "elapsed": 0.10305929183959961,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.86328125
+      },
+      "bundle_adjustment": {
+        "scan_id": 22,
+        "elapsed": 0.10534167289733887,
+        "poses_optimized": 23,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.86328125
+      },
+      "total_time": 0.4630711078643799
+    },
+    "23": {
+      "feature_extraction": {
+        "scan_id": 23,
+        "elapsed": 0.11037254333496094,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "pose_estimation": {
+        "scan_id": 23,
+        "elapsed": 0.1068732738494873,
+        "pose": {
+          "x": -0.48712147653876997,
+          "y": -0.36238333640583537,
+          "theta": 0.4524147501411462
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "loop_closure": {
+        "scan_id": 23,
+        "elapsed": 0.10338830947875977,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "bundle_adjustment": {
+        "scan_id": 23,
+        "elapsed": 0.10728025436401367,
+        "poses_optimized": 24,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "total_time": 0.4279143810272217
+    },
+    "24": {
+      "feature_extraction": {
+        "scan_id": 24,
+        "elapsed": 0.1470050811767578,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "pose_estimation": {
+        "scan_id": 24,
+        "elapsed": 0.10756945610046387,
+        "pose": {
+          "x": -0.6729909000530627,
+          "y": -0.6924503151518482,
+          "theta": -1.1229618733602431
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "loop_closure": {
+        "scan_id": 24,
+        "elapsed": 0.10331296920776367,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "bundle_adjustment": {
+        "scan_id": 24,
+        "elapsed": 0.10543012619018555,
+        "poses_optimized": 25,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.8671875
+      },
+      "total_time": 0.4633176326751709
+    },
+    "25": {
+      "feature_extraction": {
+        "scan_id": 25,
+        "elapsed": 0.14521288871765137,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "pose_estimation": {
+        "scan_id": 25,
+        "elapsed": 0.10267996788024902,
+        "pose": {
+          "x": 0.6518563997522226,
+          "y": -2.0893231154977547,
+          "theta": 0.3176691215265559
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "loop_closure": {
+        "scan_id": 25,
+        "elapsed": 0.10354232788085938,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "bundle_adjustment": {
+        "scan_id": 25,
+        "elapsed": 0.10405158996582031,
+        "poses_optimized": 26,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "total_time": 0.4554867744445801
+    },
+    "26": {
+      "feature_extraction": {
+        "scan_id": 26,
+        "elapsed": 0.13720297813415527,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 18.9,
+        "memory_mb": 33.87109375
+      },
+      "pose_estimation": {
+        "scan_id": 26,
+        "elapsed": 0.10543560981750488,
+        "pose": {
+          "x": -0.06402270987561538,
+          "y": -0.14711133379430488,
+          "theta": 1.9865104635300677
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "loop_closure": {
+        "scan_id": 26,
+        "elapsed": 0.10246396064758301,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "bundle_adjustment": {
+        "scan_id": 26,
+        "elapsed": 0.10468149185180664,
+        "poses_optimized": 27,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.87109375
+      },
+      "total_time": 0.4497840404510498
+    },
+    "27": {
+      "feature_extraction": {
+        "scan_id": 27,
+        "elapsed": 0.13504576683044434,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "pose_estimation": {
+        "scan_id": 27,
+        "elapsed": 0.10566449165344238,
+        "pose": {
+          "x": -0.5871634599477586,
+          "y": -2.058087249000302,
+          "theta": -0.843835002259408
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "loop_closure": {
+        "scan_id": 27,
+        "elapsed": 0.10323190689086914,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "bundle_adjustment": {
+        "scan_id": 27,
+        "elapsed": 0.10461902618408203,
+        "poses_optimized": 28,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "total_time": 0.4485611915588379
+    },
+    "28": {
+      "feature_extraction": {
+        "scan_id": 28,
+        "elapsed": 0.14551901817321777,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "pose_estimation": {
+        "scan_id": 28,
+        "elapsed": 0.10345983505249023,
+        "pose": {
+          "x": 0.33910618227758416,
+          "y": 0.3315852023637767,
+          "theta": -0.3608233279137459
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 19.4,
+        "memory_mb": 33.88671875
+      },
+      "loop_closure": {
+        "scan_id": 28,
+        "elapsed": 0.10242247581481934,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "bundle_adjustment": {
+        "scan_id": 28,
+        "elapsed": 0.10367846488952637,
+        "poses_optimized": 29,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "total_time": 0.4550797939300537
+    },
+    "29": {
+      "feature_extraction": {
+        "scan_id": 29,
+        "elapsed": 0.1299881935119629,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "pose_estimation": {
+        "scan_id": 29,
+        "elapsed": 0.10368561744689941,
+        "pose": {
+          "x": 0.8742223403579241,
+          "y": -0.07135641258969629,
+          "theta": 0.10255210949580867
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "loop_closure": {
+        "scan_id": 29,
+        "elapsed": 0.10558795928955078,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "bundle_adjustment": {
+        "scan_id": 29,
+        "elapsed": 0.10552358627319336,
+        "poses_optimized": 30,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.88671875
+      },
+      "total_time": 0.44478535652160645
+    },
+    "30": {
+      "feature_extraction": {
+        "scan_id": 30,
+        "elapsed": 0.13885283470153809,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "pose_estimation": {
+        "scan_id": 30,
+        "elapsed": 0.11163997650146484,
+        "pose": {
+          "x": 1.0709701899533557,
+          "y": -0.5755996024591977,
+          "theta": 0.9422540963910552
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "loop_closure": {
+        "scan_id": 30,
+        "elapsed": 0.1050562858581543,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 9.6,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "bundle_adjustment": {
+        "scan_id": 30,
+        "elapsed": 0.10660934448242188,
+        "poses_optimized": 31,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "total_time": 0.4621584415435791
+    },
+    "31": {
+      "feature_extraction": {
+        "scan_id": 31,
+        "elapsed": 0.14246821403503418,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "pose_estimation": {
+        "scan_id": 31,
+        "elapsed": 0.10359382629394531,
+        "pose": {
+          "x": -0.8405293473833182,
+          "y": 0.5872545602079046,
+          "theta": -0.829025435532593
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "loop_closure": {
+        "scan_id": 31,
+        "elapsed": 0.10239863395690918,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "bundle_adjustment": {
+        "scan_id": 31,
+        "elapsed": 0.10271000862121582,
+        "poses_optimized": 32,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "total_time": 0.4511706829071045
+    },
+    "32": {
+      "feature_extraction": {
+        "scan_id": 32,
+        "elapsed": 0.14647650718688965,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "pose_estimation": {
+        "scan_id": 32,
+        "elapsed": 0.10314416885375977,
+        "pose": {
+          "x": 0.49451578909348265,
+          "y": -0.4036711740989136,
+          "theta": 0.09435216848252945
+        },
+        "cpu_start": 9.8,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "loop_closure": {
+        "scan_id": 32,
+        "elapsed": 0.10337591171264648,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "bundle_adjustment": {
+        "scan_id": 32,
+        "elapsed": 0.10555744171142578,
+        "poses_optimized": 33,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.890625
+      },
+      "total_time": 0.4585540294647217
+    },
+    "33": {
+      "feature_extraction": {
+        "scan_id": 33,
+        "elapsed": 0.1420905590057373,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.91015625
+      },
+      "pose_estimation": {
+        "scan_id": 33,
+        "elapsed": 0.10467362403869629,
+        "pose": {
+          "x": -1.6434483257189316,
+          "y": -0.20941191035644632,
+          "theta": -0.31184412573051795
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.91015625
+      },
+      "loop_closure": {
+        "scan_id": 33,
+        "elapsed": 0.1017003059387207,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.91015625
+      },
+      "bundle_adjustment": {
+        "scan_id": 33,
+        "elapsed": 0.10165119171142578,
+        "poses_optimized": 34,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.91015625
+      },
+      "total_time": 0.4501156806945801
+    },
+    "34": {
+      "feature_extraction": {
+        "scan_id": 34,
+        "elapsed": 0.14130115509033203,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "pose_estimation": {
+        "scan_id": 34,
+        "elapsed": 0.10451865196228027,
+        "pose": {
+          "x": 0.4042315189748003,
+          "y": -1.4875094328593195,
+          "theta": 0.20498948876468162
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "loop_closure": {
+        "scan_id": 34,
+        "elapsed": 0.10574603080749512,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "bundle_adjustment": {
+        "scan_id": 34,
+        "elapsed": 0.1055593490600586,
+        "poses_optimized": 35,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "total_time": 0.457125186920166
+    },
+    "35": {
+      "feature_extraction": {
+        "scan_id": 35,
+        "elapsed": 0.1403331756591797,
+        "features_extracted": 1000,
+        "cpu_start": 9.7,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "pose_estimation": {
+        "scan_id": 35,
+        "elapsed": 0.10258293151855469,
+        "pose": {
+          "x": -1.1213345804473327,
+          "y": 0.21995712798076986,
+          "theta": -1.2475569907374497
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "loop_closure": {
+        "scan_id": 35,
+        "elapsed": 0.10860657691955566,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "bundle_adjustment": {
+        "scan_id": 35,
+        "elapsed": 0.10265159606933594,
+        "poses_optimized": 36,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.921875
+      },
+      "total_time": 0.454174280166626
+    },
+    "36": {
+      "feature_extraction": {
+        "scan_id": 36,
+        "elapsed": 0.14037775993347168,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.92578125
+      },
+      "pose_estimation": {
+        "scan_id": 36,
+        "elapsed": 0.10550475120544434,
+        "pose": {
+          "x": -0.704226728674009,
+          "y": -1.6617878373171422,
+          "theta": 0.5414262786686134
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.92578125
+      },
+      "loop_closure": {
+        "scan_id": 36,
+        "elapsed": 0.10250425338745117,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9296875
+      },
+      "bundle_adjustment": {
+        "scan_id": 36,
+        "elapsed": 0.10146617889404297,
+        "poses_optimized": 37,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9296875
+      },
+      "total_time": 0.44985294342041016
+    },
+    "37": {
+      "feature_extraction": {
+        "scan_id": 37,
+        "elapsed": 0.14193320274353027,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "pose_estimation": {
+        "scan_id": 37,
+        "elapsed": 0.10484838485717773,
+        "pose": {
+          "x": 1.8378105312412754,
+          "y": 0.48498235195932043,
+          "theta": 0.5744750072751978
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "loop_closure": {
+        "scan_id": 37,
+        "elapsed": 0.10407638549804688,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "bundle_adjustment": {
+        "scan_id": 37,
+        "elapsed": 0.10170459747314453,
+        "poses_optimized": 38,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "total_time": 0.4525625705718994
+    },
+    "38": {
+      "feature_extraction": {
+        "scan_id": 38,
+        "elapsed": 0.13524222373962402,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "pose_estimation": {
+        "scan_id": 38,
+        "elapsed": 0.10275626182556152,
+        "pose": {
+          "x": 0.604545409504527,
+          "y": -0.051144197133610264,
+          "theta": 2.027599755427876
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "loop_closure": {
+        "scan_id": 38,
+        "elapsed": 0.10106492042541504,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "bundle_adjustment": {
+        "scan_id": 38,
+        "elapsed": 0.1090230941772461,
+        "poses_optimized": 39,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "total_time": 0.4480865001678467
+    },
+    "39": {
+      "feature_extraction": {
+        "scan_id": 39,
+        "elapsed": 0.14083361625671387,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "pose_estimation": {
+        "scan_id": 39,
+        "elapsed": 0.1023252010345459,
+        "pose": {
+          "x": 0.20866313768219186,
+          "y": 1.0105875913087228,
+          "theta": -1.9334109743563888
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "loop_closure": {
+        "scan_id": 39,
+        "elapsed": 0.1024632453918457,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "bundle_adjustment": {
+        "scan_id": 39,
+        "elapsed": 0.10617971420288086,
+        "poses_optimized": 40,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.94140625
+      },
+      "total_time": 0.45180177688598633
+    },
+    "40": {
+      "feature_extraction": {
+        "scan_id": 40,
+        "elapsed": 0.1441810131072998,
+        "features_extracted": 1000,
+        "cpu_start": 9.4,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 40,
+        "elapsed": 0.10489749908447266,
+        "pose": {
+          "x": -1.2482241042109037,
+          "y": 0.6007225485453549,
+          "theta": -1.8973614907738416
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 9.7,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 40,
+        "elapsed": 0.10447978973388672,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 40,
+        "elapsed": 0.10359382629394531,
+        "poses_optimized": 41,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.4571521282196045
+    },
+    "41": {
+      "feature_extraction": {
+        "scan_id": 41,
+        "elapsed": 0.13907575607299805,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 41,
+        "elapsed": 0.10670614242553711,
+        "pose": {
+          "x": -0.8514099843110708,
+          "y": 0.04333077088153524,
+          "theta": 0.7113937171544792
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 41,
+        "elapsed": 0.10489821434020996,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 9.7,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 41,
+        "elapsed": 0.10320591926574707,
+        "poses_optimized": 42,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.4538860321044922
+    },
+    "42": {
+      "feature_extraction": {
+        "scan_id": 42,
+        "elapsed": 0.14528107643127441,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 42,
+        "elapsed": 0.10314083099365234,
+        "pose": {
+          "x": -0.20874766998792796,
+          "y": -1.7110957825277062,
+          "theta": 0.4825975743644478
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 42,
+        "elapsed": 0.10699224472045898,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 42,
+        "elapsed": 0.10769820213317871,
+        "poses_optimized": 43,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.46311235427856445
+    },
+    "43": {
+      "feature_extraction": {
+        "scan_id": 43,
+        "elapsed": 0.14780068397521973,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 43,
+        "elapsed": 0.10321235656738281,
+        "pose": {
+          "x": 0.6647912183983873,
+          "y": 0.3325295895853007,
+          "theta": 0.4164434045480078
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 43,
+        "elapsed": 0.10382390022277832,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 43,
+        "elapsed": 0.10308194160461426,
+        "poses_optimized": 44,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.4579188823699951
+    },
+    "44": {
+      "feature_extraction": {
+        "scan_id": 44,
+        "elapsed": 0.13107895851135254,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 44,
+        "elapsed": 0.10268783569335938,
+        "pose": {
+          "x": -0.28050033195817925,
+          "y": -1.9182524914879402,
+          "theta": 0.1848137731731491
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 44,
+        "elapsed": 0.10646915435791016,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 9.5,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 44,
+        "elapsed": 0.10622334480285645,
+        "poses_optimized": 45,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.4464592933654785
+    },
+    "45": {
+      "feature_extraction": {
+        "scan_id": 45,
+        "elapsed": 0.1365504264831543,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 45,
+        "elapsed": 0.10478734970092773,
+        "pose": {
+          "x": 0.4443972913124265,
+          "y": 0.539220753071743,
+          "theta": -0.8219824699835363
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 45,
+        "elapsed": 0.10288667678833008,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 45,
+        "elapsed": 0.1028752326965332,
+        "poses_optimized": 46,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.4470996856689453
+    },
+    "46": {
+      "feature_extraction": {
+        "scan_id": 46,
+        "elapsed": 0.13725686073303223,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 46,
+        "elapsed": 0.10301470756530762,
+        "pose": {
+          "x": -0.15398717782099894,
+          "y": -0.8124852580370951,
+          "theta": 2.47393620920174
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 46,
+        "elapsed": 0.10452818870544434,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 46,
+        "elapsed": 0.10312986373901367,
+        "poses_optimized": 47,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.44792962074279785
+    },
+    "47": {
+      "feature_extraction": {
+        "scan_id": 47,
+        "elapsed": 0.13172698020935059,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 47,
+        "elapsed": 0.10929751396179199,
+        "pose": {
+          "x": -0.9105237748244698,
+          "y": 2.2914011702589154,
+          "theta": -0.17732083486568118
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 47,
+        "elapsed": 0.10501646995544434,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 47,
+        "elapsed": 0.10630035400390625,
+        "poses_optimized": 48,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.45234131813049316
+    },
+    "48": {
+      "feature_extraction": {
+        "scan_id": 48,
+        "elapsed": 0.14334440231323242,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "pose_estimation": {
+        "scan_id": 48,
+        "elapsed": 0.10222744941711426,
+        "pose": {
+          "x": -1.586399220443951,
+          "y": -0.23018991374662123,
+          "theta": 0.951723138736744
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "loop_closure": {
+        "scan_id": 48,
+        "elapsed": 0.10477781295776367,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 48,
+        "elapsed": 0.10629415512084961,
+        "poses_optimized": 49,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.9453125
+      },
+      "total_time": 0.45664381980895996
+    },
+    "49": {
+      "feature_extraction": {
+        "scan_id": 49,
+        "elapsed": 0.14060640335083008,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.95703125
+      },
+      "pose_estimation": {
+        "scan_id": 49,
+        "elapsed": 0.10132288932800293,
+        "pose": {
+          "x": 0.9227426403877816,
+          "y": 0.3828254450127056,
+          "theta": 0.24460384885715056
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.95703125
+      },
+      "loop_closure": {
+        "scan_id": 49,
+        "elapsed": 0.10164403915405273,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.95703125
+      },
+      "bundle_adjustment": {
+        "scan_id": 49,
+        "elapsed": 0.10171294212341309,
+        "poses_optimized": 50,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.95703125
+      },
+      "total_time": 0.44528627395629883
+    },
+    "50": {
+      "feature_extraction": {
+        "scan_id": 50,
+        "elapsed": 0.12807607650756836,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.96484375
+      },
+      "pose_estimation": {
+        "scan_id": 50,
+        "elapsed": 0.10628080368041992,
+        "pose": {
+          "x": -1.3110951913485638,
+          "y": -0.486861948601736,
+          "theta": -1.193817854234558
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.96484375
+      },
+      "loop_closure": {
+        "scan_id": 50,
+        "elapsed": 0.10271549224853516,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 33.96484375
+      },
+      "bundle_adjustment": {
+        "scan_id": 50,
+        "elapsed": 0.1569194793701172,
+        "poses_optimized": 51,
+        "cpu_start": 0.0,
+        "cpu_end": 502.2,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.4939918518066406
+    },
+    "51": {
+      "feature_extraction": {
+        "scan_id": 51,
+        "elapsed": 0.12213253974914551,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "pose_estimation": {
+        "scan_id": 51,
+        "elapsed": 0.10529184341430664,
+        "pose": {
+          "x": 0.13326219439505535,
+          "y": 1.5802356027283686,
+          "theta": 0.9181019246501929
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "loop_closure": {
+        "scan_id": 51,
+        "elapsed": 0.10298776626586914,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "bundle_adjustment": {
+        "scan_id": 51,
+        "elapsed": 0.10286402702331543,
+        "poses_optimized": 52,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "total_time": 0.4332761764526367
+    },
+    "52": {
+      "feature_extraction": {
+        "scan_id": 52,
+        "elapsed": 0.14024043083190918,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "pose_estimation": {
+        "scan_id": 52,
+        "elapsed": 0.10467767715454102,
+        "pose": {
+          "x": 0.1560127698961105,
+          "y": 0.2516027644139682,
+          "theta": -0.3176208422454849
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "loop_closure": {
+        "scan_id": 52,
+        "elapsed": 0.10246467590332031,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "bundle_adjustment": {
+        "scan_id": 52,
+        "elapsed": 0.10634803771972656,
+        "poses_optimized": 53,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "total_time": 0.45373082160949707
+    },
+    "53": {
+      "feature_extraction": {
+        "scan_id": 53,
+        "elapsed": 0.14116668701171875,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "pose_estimation": {
+        "scan_id": 53,
+        "elapsed": 0.10323786735534668,
+        "pose": {
+          "x": 1.1823517206102414,
+          "y": 0.8032938693509779,
+          "theta": -0.8189118290628428
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 9.4,
+        "memory_mb": 46.09375
+      },
+      "loop_closure": {
+        "scan_id": 53,
+        "elapsed": 0.1020498275756836,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "bundle_adjustment": {
+        "scan_id": 53,
+        "elapsed": 0.1014242172241211,
+        "poses_optimized": 54,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "total_time": 0.4478785991668701
+    },
+    "54": {
+      "feature_extraction": {
+        "scan_id": 54,
+        "elapsed": 0.1370687484741211,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "pose_estimation": {
+        "scan_id": 54,
+        "elapsed": 0.10733580589294434,
+        "pose": {
+          "x": 0.28105007539882726,
+          "y": 0.1484957008442265,
+          "theta": 1.7109496568718607
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "loop_closure": {
+        "scan_id": 54,
+        "elapsed": 0.10201311111450195,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "bundle_adjustment": {
+        "scan_id": 54,
+        "elapsed": 0.1062321662902832,
+        "poses_optimized": 55,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.09375
+      },
+      "total_time": 0.4526498317718506
+    },
+    "55": {
+      "feature_extraction": {
+        "scan_id": 55,
+        "elapsed": 0.14167284965515137,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "pose_estimation": {
+        "scan_id": 55,
+        "elapsed": 0.10525631904602051,
+        "pose": {
+          "x": 0.5922859639957344,
+          "y": -0.7748825089803714,
+          "theta": -0.2951642654183855
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "loop_closure": {
+        "scan_id": 55,
+        "elapsed": 0.10405969619750977,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "bundle_adjustment": {
+        "scan_id": 55,
+        "elapsed": 0.10700607299804688,
+        "poses_optimized": 56,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "total_time": 0.4579949378967285
+    },
+    "56": {
+      "feature_extraction": {
+        "scan_id": 56,
+        "elapsed": 0.14020895957946777,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "pose_estimation": {
+        "scan_id": 56,
+        "elapsed": 0.10573053359985352,
+        "pose": {
+          "x": 0.43843604073801323,
+          "y": -1.0043407121510217,
+          "theta": -0.40145718755233695
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "loop_closure": {
+        "scan_id": 56,
+        "elapsed": 0.1017003059387207,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 9.9,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "bundle_adjustment": {
+        "scan_id": 56,
+        "elapsed": 0.10476565361022949,
+        "poses_optimized": 57,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1015625
+      },
+      "total_time": 0.4524054527282715
+    },
+    "57": {
+      "feature_extraction": {
+        "scan_id": 57,
+        "elapsed": 0.14959168434143066,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.10546875
+      },
+      "pose_estimation": {
+        "scan_id": 57,
+        "elapsed": 0.1017613410949707,
+        "pose": {
+          "x": 0.521738720910257,
+          "y": 0.24969127028802998,
+          "theta": -0.5515221613879318
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.10546875
+      },
+      "loop_closure": {
+        "scan_id": 57,
+        "elapsed": 0.10501718521118164,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.10546875
+      },
+      "bundle_adjustment": {
+        "scan_id": 57,
+        "elapsed": 0.10406923294067383,
+        "poses_optimized": 58,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.10546875
+      },
+      "total_time": 0.46043944358825684
+    },
+    "58": {
+      "feature_extraction": {
+        "scan_id": 58,
+        "elapsed": 0.13630461692810059,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "pose_estimation": {
+        "scan_id": 58,
+        "elapsed": 0.10495662689208984,
+        "pose": {
+          "x": 0.328739746940701,
+          "y": -0.9771694581174976,
+          "theta": 0.42832717555040456
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "loop_closure": {
+        "scan_id": 58,
+        "elapsed": 0.10153675079345703,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 58,
+        "elapsed": 0.10492897033691406,
+        "poses_optimized": 59,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "total_time": 0.4477269649505615
+    },
+    "59": {
+      "feature_extraction": {
+        "scan_id": 59,
+        "elapsed": 0.1303849220275879,
+        "features_extracted": 1000,
+        "cpu_start": 9.9,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "pose_estimation": {
+        "scan_id": 59,
+        "elapsed": 0.10482239723205566,
+        "pose": {
+          "x": -0.45569605928673634,
+          "y": 1.1927973993163425,
+          "theta": 1.1819215216730707
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "loop_closure": {
+        "scan_id": 59,
+        "elapsed": 0.10504627227783203,
+        "loop_detected": false,
+        "total_loops": 0,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 59,
+        "elapsed": 0.10267066955566406,
+        "poses_optimized": 60,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.1171875
+      },
+      "total_time": 0.44292426109313965
+    },
+    "60": {
+      "feature_extraction": {
+        "scan_id": 60,
+        "elapsed": 0.14162588119506836,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.12109375
+      },
+      "pose_estimation": {
+        "scan_id": 60,
+        "elapsed": 0.10377192497253418,
+        "pose": {
+          "x": -0.3159228077220856,
+          "y": 0.31434792054233074,
+          "theta": 1.11106696170301
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.12109375
+      },
+      "loop_closure": {
+        "scan_id": 60,
+        "elapsed": 0.10563087463378906,
+        "loop_detected": true,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.12109375
+      },
+      "bundle_adjustment": {
+        "scan_id": 60,
+        "elapsed": 0.13932251930236816,
+        "poses_optimized": 61,
+        "cpu_start": 0.0,
+        "cpu_end": 492.1,
+        "memory_mb": 47.21875
+      },
+      "total_time": 0.49035120010375977
+    },
+    "61": {
+      "feature_extraction": {
+        "scan_id": 61,
+        "elapsed": 0.1303098201751709,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4453125
+      },
+      "pose_estimation": {
+        "scan_id": 61,
+        "elapsed": 0.10702967643737793,
+        "pose": {
+          "x": 0.18874994404838055,
+          "y": 0.09733027073727908,
+          "theta": 2.1509269749378075
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4453125
+      },
+      "loop_closure": {
+        "scan_id": 61,
+        "elapsed": 0.10673880577087402,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4453125
+      },
+      "bundle_adjustment": {
+        "scan_id": 61,
+        "elapsed": 0.10525131225585938,
+        "poses_optimized": 62,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4453125
+      },
+      "total_time": 0.4493296146392822
+    },
+    "62": {
+      "feature_extraction": {
+        "scan_id": 62,
+        "elapsed": 0.14048337936401367,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 9.6,
+        "memory_mb": 46.44921875
+      },
+      "pose_estimation": {
+        "scan_id": 62,
+        "elapsed": 0.10216450691223145,
+        "pose": {
+          "x": -0.01213103737795617,
+          "y": -0.15341853436278016,
+          "theta": -0.5096929690040984
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.44921875
+      },
+      "loop_closure": {
+        "scan_id": 62,
+        "elapsed": 0.10504436492919922,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.44921875
+      },
+      "bundle_adjustment": {
+        "scan_id": 62,
+        "elapsed": 0.10547161102294922,
+        "poses_optimized": 63,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.44921875
+      },
+      "total_time": 0.45316386222839355
+    },
+    "63": {
+      "feature_extraction": {
+        "scan_id": 63,
+        "elapsed": 0.14514946937561035,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "pose_estimation": {
+        "scan_id": 63,
+        "elapsed": 0.10445213317871094,
+        "pose": {
+          "x": 0.16368890031691558,
+          "y": 1.4264081096822252,
+          "theta": 0.8073677246506021
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "loop_closure": {
+        "scan_id": 63,
+        "elapsed": 0.10660195350646973,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "bundle_adjustment": {
+        "scan_id": 63,
+        "elapsed": 0.10283803939819336,
+        "poses_optimized": 64,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "total_time": 0.4590415954589844
+    },
+    "64": {
+      "feature_extraction": {
+        "scan_id": 64,
+        "elapsed": 0.1327037811279297,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 9.9,
+        "memory_mb": 46.4609375
+      },
+      "pose_estimation": {
+        "scan_id": 64,
+        "elapsed": 0.10317492485046387,
+        "pose": {
+          "x": -0.2516955732211643,
+          "y": -0.3277884146827622,
+          "theta": 0.4045470174423999
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "loop_closure": {
+        "scan_id": 64,
+        "elapsed": 0.10105156898498535,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "bundle_adjustment": {
+        "scan_id": 64,
+        "elapsed": 0.10689091682434082,
+        "poses_optimized": 65,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4609375
+      },
+      "total_time": 0.4438211917877197
+    },
+    "65": {
+      "feature_extraction": {
+        "scan_id": 65,
+        "elapsed": 0.14234328269958496,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "pose_estimation": {
+        "scan_id": 65,
+        "elapsed": 0.10176372528076172,
+        "pose": {
+          "x": -0.6788487972288119,
+          "y": -0.4749081901576076,
+          "theta": -1.3254013271190739
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "loop_closure": {
+        "scan_id": 65,
+        "elapsed": 0.10441231727600098,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "bundle_adjustment": {
+        "scan_id": 65,
+        "elapsed": 0.10198855400085449,
+        "poses_optimized": 66,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "total_time": 0.45050787925720215
+    },
+    "66": {
+      "feature_extraction": {
+        "scan_id": 66,
+        "elapsed": 0.1387157440185547,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "pose_estimation": {
+        "scan_id": 66,
+        "elapsed": 0.10330033302307129,
+        "pose": {
+          "x": -1.9110541047702054,
+          "y": 0.14234751261063783,
+          "theta": -1.3941256943156801
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "loop_closure": {
+        "scan_id": 66,
+        "elapsed": 0.10358715057373047,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "bundle_adjustment": {
+        "scan_id": 66,
+        "elapsed": 0.10369873046875,
+        "poses_optimized": 67,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "total_time": 0.44930195808410645
+    },
+    "67": {
+      "feature_extraction": {
+        "scan_id": 67,
+        "elapsed": 0.13645410537719727,
+        "features_extracted": 1000,
+        "cpu_start": 9.5,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "pose_estimation": {
+        "scan_id": 67,
+        "elapsed": 0.10544323921203613,
+        "pose": {
+          "x": 1.1043017696643183,
+          "y": 0.4474314786156131,
+          "theta": -0.9405757017890768
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "loop_closure": {
+        "scan_id": 67,
+        "elapsed": 0.10505819320678711,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "bundle_adjustment": {
+        "scan_id": 67,
+        "elapsed": 0.10353708267211914,
+        "poses_optimized": 68,
+        "cpu_start": 9.7,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "total_time": 0.45049262046813965
+    },
+    "68": {
+      "feature_extraction": {
+        "scan_id": 68,
+        "elapsed": 0.14565682411193848,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "pose_estimation": {
+        "scan_id": 68,
+        "elapsed": 0.10656213760375977,
+        "pose": {
+          "x": 2.029681963369888,
+          "y": -0.4243149740684666,
+          "theta": -0.697792206830762
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "loop_closure": {
+        "scan_id": 68,
+        "elapsed": 0.10223245620727539,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "bundle_adjustment": {
+        "scan_id": 68,
+        "elapsed": 0.10608816146850586,
+        "poses_optimized": 69,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.47265625
+      },
+      "total_time": 0.4605395793914795
+    },
+    "69": {
+      "feature_extraction": {
+        "scan_id": 69,
+        "elapsed": 0.14901447296142578,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.484375
+      },
+      "pose_estimation": {
+        "scan_id": 69,
+        "elapsed": 0.10325908660888672,
+        "pose": {
+          "x": -0.9789094076081271,
+          "y": -0.028057125411023343,
+          "theta": 0.6602714120499735
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.484375
+      },
+      "loop_closure": {
+        "scan_id": 69,
+        "elapsed": 0.10649466514587402,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.484375
+      },
+      "bundle_adjustment": {
+        "scan_id": 69,
+        "elapsed": 0.10512447357177734,
+        "poses_optimized": 70,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.484375
+      },
+      "total_time": 0.46389269828796387
+    },
+    "70": {
+      "feature_extraction": {
+        "scan_id": 70,
+        "elapsed": 0.1414949893951416,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "pose_estimation": {
+        "scan_id": 70,
+        "elapsed": 0.10777807235717773,
+        "pose": {
+          "x": -0.7220547042747516,
+          "y": 0.8906105040382282,
+          "theta": 2.6393871236756556
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "loop_closure": {
+        "scan_id": 70,
+        "elapsed": 0.10586738586425781,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "bundle_adjustment": {
+        "scan_id": 70,
+        "elapsed": 0.10747122764587402,
+        "poses_optimized": 71,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "total_time": 0.46261167526245117
+    },
+    "71": {
+      "feature_extraction": {
+        "scan_id": 71,
+        "elapsed": 0.13870882987976074,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "pose_estimation": {
+        "scan_id": 71,
+        "elapsed": 0.10660099983215332,
+        "pose": {
+          "x": -0.7978414899611422,
+          "y": 0.36611173795353663,
+          "theta": -0.8425082488890824
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "loop_closure": {
+        "scan_id": 71,
+        "elapsed": 0.10218453407287598,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "bundle_adjustment": {
+        "scan_id": 71,
+        "elapsed": 0.10065937042236328,
+        "poses_optimized": 72,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "total_time": 0.4481537342071533
+    },
+    "72": {
+      "feature_extraction": {
+        "scan_id": 72,
+        "elapsed": 0.1402285099029541,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "pose_estimation": {
+        "scan_id": 72,
+        "elapsed": 0.10672998428344727,
+        "pose": {
+          "x": 1.0003823960761744,
+          "y": 0.09434723201073794,
+          "theta": -1.0578538806363318
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "loop_closure": {
+        "scan_id": 72,
+        "elapsed": 0.10259604454040527,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "bundle_adjustment": {
+        "scan_id": 72,
+        "elapsed": 0.10618352890014648,
+        "poses_optimized": 73,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.4921875
+      },
+      "total_time": 0.4557380676269531
+    },
+    "73": {
+      "feature_extraction": {
+        "scan_id": 73,
+        "elapsed": 0.12623190879821777,
+        "features_extracted": 1000,
+        "cpu_start": 9.6,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "pose_estimation": {
+        "scan_id": 73,
+        "elapsed": 0.10349798202514648,
+        "pose": {
+          "x": 0.9925415517691741,
+          "y": 0.3862450377938995,
+          "theta": -1.231232427974217
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "loop_closure": {
+        "scan_id": 73,
+        "elapsed": 0.10448169708251953,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "bundle_adjustment": {
+        "scan_id": 73,
+        "elapsed": 0.10216164588928223,
+        "poses_optimized": 74,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "total_time": 0.436373233795166
+    },
+    "74": {
+      "feature_extraction": {
+        "scan_id": 74,
+        "elapsed": 0.1429598331451416,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "pose_estimation": {
+        "scan_id": 74,
+        "elapsed": 0.1082613468170166,
+        "pose": {
+          "x": -0.03176305058377116,
+          "y": 0.03478288171905081,
+          "theta": -0.49985203736950967
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "loop_closure": {
+        "scan_id": 74,
+        "elapsed": 0.1050407886505127,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "bundle_adjustment": {
+        "scan_id": 74,
+        "elapsed": 0.10684776306152344,
+        "poses_optimized": 75,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.49609375
+      },
+      "total_time": 0.46310973167419434
+    },
+    "75": {
+      "feature_extraction": {
+        "scan_id": 75,
+        "elapsed": 0.14032340049743652,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "pose_estimation": {
+        "scan_id": 75,
+        "elapsed": 0.10407757759094238,
+        "pose": {
+          "x": -0.3338388917053241,
+          "y": -0.0373522727001421,
+          "theta": 0.8052771141921128
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "loop_closure": {
+        "scan_id": 75,
+        "elapsed": 0.10249161720275879,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 75,
+        "elapsed": 0.10528993606567383,
+        "poses_optimized": 76,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "total_time": 0.4521825313568115
+    },
+    "76": {
+      "feature_extraction": {
+        "scan_id": 76,
+        "elapsed": 0.1457526683807373,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "pose_estimation": {
+        "scan_id": 76,
+        "elapsed": 0.10728120803833008,
+        "pose": {
+          "x": -0.2748820376575013,
+          "y": -0.691523194214452,
+          "theta": -0.3046023243750406
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "loop_closure": {
+        "scan_id": 76,
+        "elapsed": 0.1041419506072998,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 76,
+        "elapsed": 0.10398197174072266,
+        "poses_optimized": 77,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "total_time": 0.46115779876708984
+    },
+    "77": {
+      "feature_extraction": {
+        "scan_id": 77,
+        "elapsed": 0.14485430717468262,
+        "features_extracted": 1000,
+        "cpu_start": 9.4,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "pose_estimation": {
+        "scan_id": 77,
+        "elapsed": 0.103790283203125,
+        "pose": {
+          "x": 1.8571273347578694,
+          "y": -0.29397597651964996,
+          "theta": 1.3857516280375723
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "loop_closure": {
+        "scan_id": 77,
+        "elapsed": 0.10192537307739258,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 77,
+        "elapsed": 0.10265970230102539,
+        "poses_optimized": 78,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "total_time": 0.4532296657562256
+    },
+    "78": {
+      "feature_extraction": {
+        "scan_id": 78,
+        "elapsed": 0.14480876922607422,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "pose_estimation": {
+        "scan_id": 78,
+        "elapsed": 0.10781383514404297,
+        "pose": {
+          "x": -1.4574227347318094,
+          "y": 0.04484241610017392,
+          "theta": 0.4230496341066951
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "loop_closure": {
+        "scan_id": 78,
+        "elapsed": 0.10298705101013184,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 78,
+        "elapsed": 0.10613560676574707,
+        "poses_optimized": 79,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "total_time": 0.4617452621459961
+    },
+    "79": {
+      "feature_extraction": {
+        "scan_id": 79,
+        "elapsed": 0.1391456127166748,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "pose_estimation": {
+        "scan_id": 79,
+        "elapsed": 0.1037592887878418,
+        "pose": {
+          "x": -0.07961617822868611,
+          "y": -0.6271389849931334,
+          "theta": 0.02238822914211573
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "loop_closure": {
+        "scan_id": 79,
+        "elapsed": 0.10538983345031738,
+        "loop_detected": false,
+        "total_loops": 1,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 79,
+        "elapsed": 0.10181593894958496,
+        "poses_optimized": 80,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "total_time": 0.45011067390441895
+    },
+    "80": {
+      "feature_extraction": {
+        "scan_id": 80,
+        "elapsed": 0.1423499584197998,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.515625
+      },
+      "pose_estimation": {
+        "scan_id": 80,
+        "elapsed": 0.10760831832885742,
+        "pose": {
+          "x": -0.37010508706714007,
+          "y": 1.525836520316711,
+          "theta": -0.3081505809812719
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.515625
+      },
+      "loop_closure": {
+        "scan_id": 80,
+        "elapsed": 0.10613799095153809,
+        "loop_detected": true,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 9.4,
+        "memory_mb": 46.515625
+      },
+      "bundle_adjustment": {
+        "scan_id": 80,
+        "elapsed": 0.16038727760314941,
+        "poses_optimized": 81,
+        "cpu_start": 0.0,
+        "cpu_end": 500.4,
+        "memory_mb": 48.12109375
+      },
+      "total_time": 0.5164835453033447
+    },
+    "81": {
+      "feature_extraction": {
+        "scan_id": 81,
+        "elapsed": 0.1223442554473877,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "pose_estimation": {
+        "scan_id": 81,
+        "elapsed": 0.10825252532958984,
+        "pose": {
+          "x": 80.94172499537947,
+          "y": -0.07220355892582588,
+          "theta": 0.04890381412712252
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "loop_closure": {
+        "scan_id": 81,
+        "elapsed": 0.10644078254699707,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "bundle_adjustment": {
+        "scan_id": 81,
+        "elapsed": 0.10549402236938477,
+        "poses_optimized": 82,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.51171875
+      },
+      "total_time": 0.4425315856933594
+    },
+    "82": {
+      "feature_extraction": {
+        "scan_id": 82,
+        "elapsed": 0.12540340423583984,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 82,
+        "elapsed": 0.10290288925170898,
+        "pose": {
+          "x": 82.01006554834731,
+          "y": -0.06547107382483404,
+          "theta": -0.118233238610475
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 82,
+        "elapsed": 0.10265326499938965,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 82,
+        "elapsed": 0.10349607467651367,
+        "poses_optimized": 83,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.43445563316345215
+    },
+    "83": {
+      "feature_extraction": {
+        "scan_id": 83,
+        "elapsed": 0.14383721351623535,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 83,
+        "elapsed": 0.10546135902404785,
+        "pose": {
+          "x": 82.95822785953989,
+          "y": -0.03355628050260475,
+          "theta": -0.04737053083610024
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 83,
+        "elapsed": 0.10736727714538574,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 83,
+        "elapsed": 0.10188174247741699,
+        "poses_optimized": 84,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.45854759216308594
+    },
+    "84": {
+      "feature_extraction": {
+        "scan_id": 84,
+        "elapsed": 0.14335894584655762,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 84,
+        "elapsed": 0.1031649112701416,
+        "pose": {
+          "x": 83.91566658394777,
+          "y": -0.0736031801713419,
+          "theta": 0.08250279518000647
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 84,
+        "elapsed": 0.10204720497131348,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 84,
+        "elapsed": 0.10180020332336426,
+        "poses_optimized": 85,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.45037126541137695
+    },
+    "85": {
+      "feature_extraction": {
+        "scan_id": 85,
+        "elapsed": 0.1407320499420166,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 85,
+        "elapsed": 0.1024620532989502,
+        "pose": {
+          "x": 84.94907136678907,
+          "y": 0.14233137864011064,
+          "theta": -0.0336594084528598
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 85,
+        "elapsed": 0.10474920272827148,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 85,
+        "elapsed": 0.10534882545471191,
+        "poses_optimized": 86,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.4532921314239502
+    },
+    "86": {
+      "feature_extraction": {
+        "scan_id": 86,
+        "elapsed": 0.14601898193359375,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 86,
+        "elapsed": 0.10444903373718262,
+        "pose": {
+          "x": 85.99092758398916,
+          "y": 0.03900191248599064,
+          "theta": 0.08842768688350701
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 86,
+        "elapsed": 0.10610032081604004,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 86,
+        "elapsed": 0.10142397880554199,
+        "poses_optimized": 87,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.4579923152923584
+    },
+    "87": {
+      "feature_extraction": {
+        "scan_id": 87,
+        "elapsed": 0.14009785652160645,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 87,
+        "elapsed": 0.10570788383483887,
+        "pose": {
+          "x": 87.00232150811064,
+          "y": -0.006935746299144241,
+          "theta": 0.024505647387786576
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 87,
+        "elapsed": 0.10391807556152344,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 87,
+        "elapsed": 0.10283851623535156,
+        "poses_optimized": 88,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.4525623321533203
+    },
+    "88": {
+      "feature_extraction": {
+        "scan_id": 88,
+        "elapsed": 0.14287781715393066,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "pose_estimation": {
+        "scan_id": 88,
+        "elapsed": 0.10357475280761719,
+        "pose": {
+          "x": 87.87610916446769,
+          "y": 0.013946259001804504,
+          "theta": -0.012233208904984895
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "loop_closure": {
+        "scan_id": 88,
+        "elapsed": 0.10645413398742676,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "bundle_adjustment": {
+        "scan_id": 88,
+        "elapsed": 0.10251641273498535,
+        "poses_optimized": 89,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.53125
+      },
+      "total_time": 0.45542311668395996
+    },
+    "89": {
+      "feature_extraction": {
+        "scan_id": 89,
+        "elapsed": 0.14458060264587402,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5390625
+      },
+      "pose_estimation": {
+        "scan_id": 89,
+        "elapsed": 0.1076817512512207,
+        "pose": {
+          "x": 88.99158065808375,
+          "y": 0.08109602391261643,
+          "theta": 0.013669300797270087
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5390625
+      },
+      "loop_closure": {
+        "scan_id": 89,
+        "elapsed": 0.10381317138671875,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5390625
+      },
+      "bundle_adjustment": {
+        "scan_id": 89,
+        "elapsed": 0.10402059555053711,
+        "poses_optimized": 90,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5390625
+      },
+      "total_time": 0.4600961208343506
+    },
+    "90": {
+      "feature_extraction": {
+        "scan_id": 90,
+        "elapsed": 0.1432206630706787,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "pose_estimation": {
+        "scan_id": 90,
+        "elapsed": 0.1048436164855957,
+        "pose": {
+          "x": 90.122954459699,
+          "y": -0.013480847245792371,
+          "theta": -0.015863782600039535
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 9.8,
+        "memory_mb": 46.5546875
+      },
+      "loop_closure": {
+        "scan_id": 90,
+        "elapsed": 0.10609698295593262,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "bundle_adjustment": {
+        "scan_id": 90,
+        "elapsed": 0.10354399681091309,
+        "poses_optimized": 91,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "total_time": 0.4577052593231201
+    },
+    "91": {
+      "feature_extraction": {
+        "scan_id": 91,
+        "elapsed": 0.12764334678649902,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "pose_estimation": {
+        "scan_id": 91,
+        "elapsed": 0.10543966293334961,
+        "pose": {
+          "x": 90.95595968759763,
+          "y": 0.1466205590295575,
+          "theta": -0.034037334742399665
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "loop_closure": {
+        "scan_id": 91,
+        "elapsed": 0.10318112373352051,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "bundle_adjustment": {
+        "scan_id": 91,
+        "elapsed": 0.10773706436157227,
+        "poses_optimized": 92,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "total_time": 0.4440011978149414
+    },
+    "92": {
+      "feature_extraction": {
+        "scan_id": 92,
+        "elapsed": 0.14350223541259766,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "pose_estimation": {
+        "scan_id": 92,
+        "elapsed": 0.10469412803649902,
+        "pose": {
+          "x": 92.05363542282976,
+          "y": -0.0394230722810897,
+          "theta": 0.06415055565609204
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "loop_closure": {
+        "scan_id": 92,
+        "elapsed": 0.10204219818115234,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "bundle_adjustment": {
+        "scan_id": 92,
+        "elapsed": 0.1034994125366211,
+        "poses_optimized": 93,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "total_time": 0.4537379741668701
+    },
+    "93": {
+      "feature_extraction": {
+        "scan_id": 93,
+        "elapsed": 0.13892483711242676,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "pose_estimation": {
+        "scan_id": 93,
+        "elapsed": 0.10365891456604004,
+        "pose": {
+          "x": 92.97335276534487,
+          "y": 0.06976163234813838,
+          "theta": 0.045921739096804
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "loop_closure": {
+        "scan_id": 93,
+        "elapsed": 0.10201072692871094,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "bundle_adjustment": {
+        "scan_id": 93,
+        "elapsed": 0.10545921325683594,
+        "poses_optimized": 94,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5546875
+      },
+      "total_time": 0.45005369186401367
+    },
+    "94": {
+      "feature_extraction": {
+        "scan_id": 94,
+        "elapsed": 0.1375563144683838,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.56640625
+      },
+      "pose_estimation": {
+        "scan_id": 94,
+        "elapsed": 0.10498452186584473,
+        "pose": {
+          "x": 93.96381489487602,
+          "y": -0.061344777973307466,
+          "theta": 0.12424941554076502
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.56640625
+      },
+      "loop_closure": {
+        "scan_id": 94,
+        "elapsed": 0.1025395393371582,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.56640625
+      },
+      "bundle_adjustment": {
+        "scan_id": 94,
+        "elapsed": 0.10302352905273438,
+        "poses_optimized": 95,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.56640625
+      },
+      "total_time": 0.4481039047241211
+    },
+    "95": {
+      "feature_extraction": {
+        "scan_id": 95,
+        "elapsed": 0.13945221900939941,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "pose_estimation": {
+        "scan_id": 95,
+        "elapsed": 0.10367631912231445,
+        "pose": {
+          "x": 94.97325442057274,
+          "y": -0.004265234847989334,
+          "theta": 0.017729927510996567
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "loop_closure": {
+        "scan_id": 95,
+        "elapsed": 0.10208630561828613,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 9.9,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "bundle_adjustment": {
+        "scan_id": 95,
+        "elapsed": 0.10322713851928711,
+        "poses_optimized": 96,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "total_time": 0.4484419822692871
+    },
+    "96": {
+      "feature_extraction": {
+        "scan_id": 96,
+        "elapsed": 0.1215362548828125,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "pose_estimation": {
+        "scan_id": 96,
+        "elapsed": 0.1065983772277832,
+        "pose": {
+          "x": 95.82994238494535,
+          "y": 0.018423227696659317,
+          "theta": 0.03721806280773464
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "loop_closure": {
+        "scan_id": 96,
+        "elapsed": 0.1037445068359375,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "bundle_adjustment": {
+        "scan_id": 96,
+        "elapsed": 0.10656619071960449,
+        "poses_optimized": 97,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "total_time": 0.4384453296661377
+    },
+    "97": {
+      "feature_extraction": {
+        "scan_id": 97,
+        "elapsed": 0.14539241790771484,
+        "features_extracted": 1000,
+        "cpu_start": 9.5,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "pose_estimation": {
+        "scan_id": 97,
+        "elapsed": 0.10402154922485352,
+        "pose": {
+          "x": 96.74790009312119,
+          "y": 0.06512465605220745,
+          "theta": 0.019697009701761255
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "loop_closure": {
+        "scan_id": 97,
+        "elapsed": 0.10206389427185059,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "bundle_adjustment": {
+        "scan_id": 97,
+        "elapsed": 0.1056060791015625,
+        "poses_optimized": 98,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "total_time": 0.45708394050598145
+    },
+    "98": {
+      "feature_extraction": {
+        "scan_id": 98,
+        "elapsed": 0.14597034454345703,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "pose_estimation": {
+        "scan_id": 98,
+        "elapsed": 0.1041722297668457,
+        "pose": {
+          "x": 98.00278524698433,
+          "y": -0.0733173688687403,
+          "theta": 0.004774798210534805
+        },
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "loop_closure": {
+        "scan_id": 98,
+        "elapsed": 0.10527348518371582,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "bundle_adjustment": {
+        "scan_id": 98,
+        "elapsed": 0.1058497428894043,
+        "poses_optimized": 99,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "total_time": 0.46126580238342285
+    },
+    "99": {
+      "feature_extraction": {
+        "scan_id": 99,
+        "elapsed": 0.13897371292114258,
+        "features_extracted": 1000,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "pose_estimation": {
+        "scan_id": 99,
+        "elapsed": 0.10425901412963867,
+        "pose": {
+          "x": 98.94647631731931,
+          "y": 0.11250517110813774,
+          "theta": 0.02799291247645865
+        },
+        "cpu_start": 9.8,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "loop_closure": {
+        "scan_id": 99,
+        "elapsed": 0.1022489070892334,
+        "loop_detected": false,
+        "total_loops": 2,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "bundle_adjustment": {
+        "scan_id": 99,
+        "elapsed": 0.10685992240905762,
+        "poses_optimized": 100,
+        "cpu_start": 0.0,
+        "cpu_end": 0.0,
+        "memory_mb": 46.5703125
+      },
+      "total_time": 0.45234155654907227
+    }
+  },
+  "system": {
+    "total_runtime": 45.45157861709595,
+    "avg_scan_time": 0.45451578617095945,
+    "peak_memory_mb": 48.12109375,
+    "total_scans": 100,
+    "loop_closures": 2
+  }
+}

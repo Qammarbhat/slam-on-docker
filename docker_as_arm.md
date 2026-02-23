@@ -210,24 +210,132 @@ Memory Info:
 Mem:           7.8Gi  ...   ← WAIT, this should be 3.5GB, not 7.8GB!
 
 ## What We've Accomplished So Far
-Component             Status          What It MeansA
-RM64 Emulation✅      Working         Your laptop can run Jetson/Pi software
+Component             Status          What It Means
+ARM64 Emulation✅     Working         Your laptop can run Jetson/Pi software
 Jetson Profile✅      Validated3      7GB RAM, 6 cores, ARM64
 Pi Profile✅          Validated3      3.5GB RAM, 4 cores, ARM64
 
 ***Phase 1 is now complete! We have a working ARM64 environment with validated resource profiles for both devices.***
 
+=============================
++++++++++++PHASE 2+++++++++++
+=============================
 
+### Phase 2 Goal
+#### What We'll BuilD.                        
+3 Docker containers connected by a virtual network
 
+#### What It Does.  
+Jetson (SLAM) → Pi (Planning) → MCU (Mock) all talking to each other exactly like real hardware
 
+#### Why It Matters
+Tests your full software stack end-to-end before touching real devices
 
+---------------------------------------------------------------------------
+## 2.1 - Design the docker compose multi-container Architecture
+---------------------------------------------------------------------------
+- wrote the docker-compose.yml (can be downloaded later)
 
+### Create the required directories for code mounting
+mkdir -p jetson-code pi-code mcu-logs
 
+### Launch all three containers
+docker compose up
 
+## Make sure this part is done:
+✅ Three ARM64 containers launched simultaneously
+✅ Virtual network created (slam_on_docker_usv-network)
+✅ All containers are connected and can talk to each other
+✅ Containers are waiting for your SLAM and planning code
 
+---------------------------------------------------------------------------
+## 2.2 - Verify network connectivuty betwen 3 containers
+---------------------------------------------------------------------------
 
+```# Test 1: Check that Jetson can reach Pi
+docker exec jetson-sim ping -c 3 pi-sim
 
+# Test 2: Check that Pi can reach MCU
+docker exec pi-sim ping -c 3 mcu-mock
 
+# Test 3: Check that Jetson can reach MCU directly
+docker exec jetson-sim ping -c 3 mcu-mock```
+
+if ping doesnt work use the below comands
+```
+# Test 1: Check that containers can resolve each other's hostnames
+docker exec jetson-sim cat /etc/hosts
+
+# Test 2: Check network connectivity using a different method
+docker exec jetson-sim bash -c "echo 'Testing connection to pi-sim' && exec 3<>/dev/tcp/pi-sim/5001 2>/dev/null && echo 'Connection successful' || echo 'Connection failed'"
+
+# Test 3: Verify all three containers are on the same network
+docker network inspect slam_on_docker_usv-network
+```
+
+--------------------------------------------------
+## 2.2 — Setting up seperate images
+--------------------------------------------------
+## 🚀 What We Built
+
+### 1️⃣ 3 Docker Images
+- Pre-installed with Python and required tools  
+- Ready to run:
+  - SLAM  
+  - Planning  
+  - MCU mock  
+
+---
+
+### 2️⃣ Virtual Network
+- Simulates real Ethernet communication  
+- Containers communicate just like real hardware devices  
+
+---
+
+### 3️⃣ MCU Listener
+- Logs all transmitted commands  
+- Enables testing without real hardware  
+
+---
+
+### 4️⃣ Resource Limits
+- Configured to match real Jetson / Raspberry Pi specifications  
+- Ensures realistic performance testing  
+
+✅ Jetson container — ARM64, Python 3.10, ready for SLAM code
+✅ Pi container — ARM64, Python 3.10, ready for planning code
+✅ MCU Mock — Actively listening on port 5002 for commands!
+
+-------------------------
+TO UNDERSTAND
+------------------------
+┌─────────────────────────────────────────────────────────────────────┐
+│                    Laptop (x86 MacBook)                             │
+│                                                                     │
+│  ┌───────────────────────────────────────────────────────────────┐  │
+│  │              Docker + QEMU ARM64 Emulation                    │  │
+│  │                                                               │  │
+│  │   ┌──────────────────────────────────────────────────────┐    │  │
+│  │   │    Docker Virtual Network (172.20.0.0/16)            │    │  │
+│  │   │                                                      │    │  │
+│  │   │  ┌──────────────┐    ┌──────────────┐   ┌────────┐   │    │  │
+│  │   │  │ jetson-sim   │───▶│   pi-sim     │──▶│  mcu   │   │    │  │
+│  │   │  │ ARM64/7GB/6c │    │ ARM64/3.5GB  │   │  mock  │   │    │  │
+│  │   │  │              │    │              │   │        │   │    │  │
+│  │   │  │ SLAM Pipeline│    │ Path Planning│   │ Logger │   │    │  │ 
+│  │   │  │ (waiting)    │    │ (waiting)    │   │ :5002  │   │    │  │
+│  │   │  └──────────────┘    └──────────────┘   └────────┘   │    │  │
+│  │   │                                                      │    │  │
+│  │   └──────────────────────────────────────────────────────┘    │  │
+│  │                                                               │  │
+│  └───────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  Volume Mounts (Local → Container):                                 │
+│  ./jetson-code    → /app/slam                                       │
+│  ./pi-code        → /app/planning                                   │
+│  ./mcu-logs       → /var/log                                        │
+└─────────────────────────────────────────────────────────────────────┘
 
 
 

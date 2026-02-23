@@ -30,9 +30,10 @@ services:
     networks:
       - usv-network
     
-    # Mount point for your SLAM code
+    # Mount point for your SLAM code and logs
     volumes:
       - ./jetson-code:/app/slam
+      - ./jetson-logs:/app/logs
     
     # Restart policy
     restart: unless-stopped

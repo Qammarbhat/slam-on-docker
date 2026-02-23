@@ -30,14 +30,16 @@ RUN apt-get update && apt-get install -y \
 # Upgrade pip
 RUN pip3 install --upgrade pip
 
-# Install common Python packages for SLAM/robotics
+# Install Python packages for SLAM/robotics
 RUN pip3 install --no-cache-dir \
     numpy \
     scipy \
     opencv-python-headless \
     matplotlib \
     pyyaml \
-    tqdm
+    tqdm \
+    networkx \
+    psutil
 
 # Environment variables
 ENV DEVICE_NAME=jetson-orin-nano-super
