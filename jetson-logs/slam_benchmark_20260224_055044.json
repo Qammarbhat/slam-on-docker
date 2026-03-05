@@ -1,0 +1,79 @@
+{
+  "run_id": "20260224_055044",
+  "script": "/app/slam/Graph-SLAM/2d_lidar_slam/src/main_clf.py",
+  "data_file": "/app/slam/Graph-SLAM/2d_lidar_slam/data/intel.clf",
+  "runs": [
+    {
+      "run_number": 1,
+      "timestamp": "2026-02-24T05:50:47.929853",
+      "success": false,
+      "elapsed_seconds": 3.0274367332458496,
+      "cpu_usage_percent": {
+        "mean": 33.875,
+        "max": 87.0,
+        "min": 8.6,
+        "std": 31.63078998381166
+      },
+      "memory_usage_mb": {
+        "mean": 808.087890625,
+        "max": 842.0078125,
+        "min": 774.09375,
+        "std": 24.623787554795488
+      },
+      "memory_delta_mb": 34.7421875,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 2,
+      "timestamp": "2026-02-24T05:50:51.292399",
+      "success": false,
+      "elapsed_seconds": 1.348196029663086,
+      "cpu_usage_percent": {
+        "mean": 52.4,
+        "max": 63.0,
+        "min": 41.8,
+        "std": 10.600000000000001
+      },
+      "memory_usage_mb": {
+        "mean": 823.650390625,
+        "max": 851.68359375,
+        "min": 795.6171875,
+        "std": 28.033203125
+      },
+      "memory_delta_mb": -1.9609375,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 3,
+      "timestamp": "2026-02-24T05:50:54.465767",
+      "success": false,
+      "elapsed_seconds": 1.1630995273590088,
+      "cpu_usage_percent": {
+        "mean": 72.5,
+        "max": 72.5,
+        "min": 72.5,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 795.578125,
+        "max": 795.578125,
+        "min": 795.578125,
+        "std": 0.0
+      },
+      "memory_delta_mb": -0.58203125,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    }
+  ],
+  "system_info": {
+    "cpu_count": 8,
+    "memory_total_gb": 7.750701904296875,
+    "memory_available_gb": 7.007640838623047,
+    "platform": "aarch64"
+  }
+}

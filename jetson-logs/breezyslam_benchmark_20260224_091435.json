@@ -1,0 +1,81 @@
+{
+  "run_id": "20260224_091435",
+  "library": "BreezySLAM",
+  "runs": [
+    {
+      "run_number": 1,
+      "timestamp": "2026-02-24T09:14:35.742312",
+      "script": "log2pgm.py",
+      "success": false,
+      "elapsed_seconds": 0.6101799011230469,
+      "cpu_usage_percent": {
+        "mean": 1.2,
+        "max": 1.2,
+        "min": 1.2,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 776.0859375,
+        "max": 776.0859375,
+        "min": 776.0859375,
+        "std": 0.0
+      },
+      "memory_delta_mb": 0.8671875,
+      "return_code": 1
+    },
+    {
+      "run_number": 2,
+      "timestamp": "2026-02-24T09:14:38.381224",
+      "script": "log2pgm.py",
+      "success": false,
+      "elapsed_seconds": 0.6305601596832275,
+      "cpu_usage_percent": {
+        "mean": 2.4,
+        "max": 2.4,
+        "min": 2.4,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 775.1484375,
+        "max": 775.1484375,
+        "min": 775.1484375,
+        "std": 0.0
+      },
+      "memory_delta_mb": -1.5078125,
+      "return_code": 1
+    },
+    {
+      "run_number": 3,
+      "timestamp": "2026-02-24T09:14:41.025697",
+      "script": "log2pgm.py",
+      "success": false,
+      "elapsed_seconds": 0.6330561637878418,
+      "cpu_usage_percent": {
+        "mean": 4.7,
+        "max": 4.7,
+        "min": 4.7,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 779.33203125,
+        "max": 779.33203125,
+        "min": 779.33203125,
+        "std": 0.0
+      },
+      "memory_delta_mb": 3.68359375,
+      "return_code": 1
+    }
+  ],
+  "system_info": {
+    "cpu_count": 8,
+    "memory_total_gb": 7.750701904296875,
+    "memory_available_gb": 6.99365234375,
+    "platform": "aarch64"
+  },
+  "installation": {
+    "breezyslam_present": true,
+    "pyroboviz_present": true,
+    "breezyslam_installed": false,
+    "pyroboviz_installed": true
+  }
+}

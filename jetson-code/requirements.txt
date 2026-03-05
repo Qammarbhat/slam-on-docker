@@ -1,0 +1,20 @@
+# Core Python packages for SLAM benchmarking
+numpy>=1.19.0
+scipy>=1.5.0
+matplotlib>=3.3.0
+
+# Performance monitoring
+psutil>=5.8.0
+
+# Image processing (for BreezySLAM visualization)
+Pillow>=8.0.0
+
+# Optional: OpenCV for advanced visualization
+opencv-python>=4.5.0
+
+# For PyRoboViz (if needed)
+pygame>=2.0.0
+
+# Build tools (already installed in container)
+setuptools>=50.0.0
+wheel>=0.36.0

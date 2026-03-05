@@ -14,3 +14,11 @@
 2026-02-23 05:51:52,619 - MCU - INFO - Listening on 0.0.0.0:5002
 2026-02-23 05:51:52,619 - MCU - INFO - Waiting for actuation commands from Raspberry Pi...
 2026-02-23 05:51:52,619 - MCU - INFO - MCU Mock ready and listening on port 5002
+2026-02-24 05:48:51,129 - MCU - INFO - === MCU Mock Listener Starting ===
+2026-02-24 05:48:51,130 - MCU - INFO - Listening on 0.0.0.0:5002
+2026-02-24 05:48:51,130 - MCU - INFO - Waiting for actuation commands from Raspberry Pi...
+2026-02-24 05:48:51,131 - MCU - INFO - MCU Mock ready and listening on port 5002
+2026-02-25 17:04:01,568 - MCU - INFO - === MCU Mock Listener Starting ===
+2026-02-25 17:04:01,568 - MCU - INFO - Listening on 0.0.0.0:5002
+2026-02-25 17:04:01,568 - MCU - INFO - Waiting for actuation commands from Raspberry Pi...
+2026-02-25 17:04:01,569 - MCU - INFO - MCU Mock ready and listening on port 5002

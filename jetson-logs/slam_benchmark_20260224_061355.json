@@ -1,0 +1,123 @@
+{
+  "run_id": "20260224_061355",
+  "script": "/app/slam/Graph-SLAM/2d_lidar_slam/src/main_clf.py",
+  "data_file": "/app/slam/Graph-SLAM/2d_lidar_slam/data/intel.clf",
+  "runs": [
+    {
+      "run_number": 1,
+      "timestamp": "2026-02-24T06:13:58.636595",
+      "success": true,
+      "elapsed_seconds": 2.721184730529785,
+      "cpu_usage_percent": {
+        "mean": 27.300000000000004,
+        "max": 77.2,
+        "min": 7.4,
+        "std": 28.889617512179008
+      },
+      "memory_usage_mb": {
+        "mean": 919.9951171875,
+        "max": 985.546875,
+        "min": 813.28125,
+        "std": 67.15819363202229
+      },
+      "memory_delta_mb": 39.09375,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    },
+    {
+      "run_number": 2,
+      "timestamp": "2026-02-24T06:14:03.397010",
+      "success": true,
+      "elapsed_seconds": 2.741426944732666,
+      "cpu_usage_percent": {
+        "mean": 21.8,
+        "max": 54.4,
+        "min": 7.4,
+        "std": 18.947691152222212
+      },
+      "memory_usage_mb": {
+        "mean": 946.890625,
+        "max": 991.32421875,
+        "min": 847.66015625,
+        "std": 58.6388390317643
+      },
+      "memory_delta_mb": -3.97265625,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    },
+    {
+      "run_number": 3,
+      "timestamp": "2026-02-24T06:14:08.093855",
+      "success": true,
+      "elapsed_seconds": 2.686007022857666,
+      "cpu_usage_percent": {
+        "mean": 19.6,
+        "max": 46.3,
+        "min": 7.4,
+        "std": 15.550401924066142
+      },
+      "memory_usage_mb": {
+        "mean": 953.9453125,
+        "max": 999.03125,
+        "min": 852.00390625,
+        "std": 59.81710756227435
+      },
+      "memory_delta_mb": 1.96484375,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    },
+    {
+      "run_number": 4,
+      "timestamp": "2026-02-24T06:14:12.679929",
+      "success": true,
+      "elapsed_seconds": 2.571969509124756,
+      "cpu_usage_percent": {
+        "mean": 27.349999999999998,
+        "max": 76.2,
+        "min": 8.6,
+        "std": 28.243981659815603
+      },
+      "memory_usage_mb": {
+        "mean": 959.97265625,
+        "max": 998.03515625,
+        "min": 863.390625,
+        "std": 55.87741206550446
+      },
+      "memory_delta_mb": -1.953125,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    },
+    {
+      "run_number": 5,
+      "timestamp": "2026-02-24T06:14:17.320705",
+      "success": true,
+      "elapsed_seconds": 2.6313135623931885,
+      "cpu_usage_percent": {
+        "mean": 25.35,
+        "max": 68.4,
+        "min": 7.4,
+        "std": 24.95500951712902
+      },
+      "memory_usage_mb": {
+        "mean": 956.6083984375,
+        "max": 996.46484375,
+        "min": 856.7421875,
+        "std": 58.106137691461896
+      },
+      "memory_delta_mb": 2.65625,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    }
+  ],
+  "system_info": {
+    "cpu_count": 8,
+    "memory_total_gb": 7.750701904296875,
+    "memory_available_gb": 6.9638214111328125,
+    "platform": "aarch64"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "run_id": "20260224_055410",
+  "script": "/app/slam/Graph-SLAM/2d_lidar_slam/src/main_clf.py",
+  "data_file": "/app/slam/Graph-SLAM/2d_lidar_slam/data/intel.clf",
+  "runs": [
+    {
+      "run_number": 1,
+      "timestamp": "2026-02-24T05:54:12.246122",
+      "success": false,
+      "elapsed_seconds": 1.3199481964111328,
+      "cpu_usage_percent": {
+        "mean": 45.3,
+        "max": 77.5,
+        "min": 13.1,
+        "std": 32.199999999999996
+      },
+      "memory_usage_mb": {
+        "mean": 811.44140625,
+        "max": 846.27734375,
+        "min": 776.60546875,
+        "std": 34.8359375
+      },
+      "memory_delta_mb": 14.9453125,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 2,
+      "timestamp": "2026-02-24T05:54:15.499765",
+      "success": false,
+      "elapsed_seconds": 1.238170862197876,
+      "cpu_usage_percent": {
+        "mean": 28.950000000000003,
+        "max": 53.2,
+        "min": 4.7,
+        "std": 24.250000000000004
+      },
+      "memory_usage_mb": {
+        "mean": 783.51171875,
+        "max": 801.19921875,
+        "min": 765.82421875,
+        "std": 17.6875
+      },
+      "memory_delta_mb": -25.3203125,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 3,
+      "timestamp": "2026-02-24T05:54:18.619419",
+      "success": false,
+      "elapsed_seconds": 1.1134552955627441,
+      "cpu_usage_percent": {
+        "mean": 73.7,
+        "max": 73.7,
+        "min": 73.7,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 782.85546875,
+        "max": 782.85546875,
+        "min": 782.85546875,
+        "std": 0.0
+      },
+      "memory_delta_mb": 24.8046875,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 4,
+      "timestamp": "2026-02-24T05:54:21.814207",
+      "success": false,
+      "elapsed_seconds": 1.1793723106384277,
+      "cpu_usage_percent": {
+        "mean": 77.6,
+        "max": 77.6,
+        "min": 77.6,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 800.32421875,
+        "max": 800.32421875,
+        "min": 800.32421875,
+        "std": 0.0
+      },
+      "memory_delta_mb": -8.83203125,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 5,
+      "timestamp": "2026-02-24T05:54:25.022923",
+      "success": false,
+      "elapsed_seconds": 1.1941936016082764,
+      "cpu_usage_percent": {
+        "mean": 70.1,
+        "max": 70.1,
+        "min": 70.1,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 795.67578125,
+        "max": 795.67578125,
+        "min": 795.67578125,
+        "std": 0.0
+      },
+      "memory_delta_mb": 28.45703125,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 6,
+      "timestamp": "2026-02-24T05:54:28.498478",
+      "success": false,
+      "elapsed_seconds": 1.4111299514770508,
+      "cpu_usage_percent": {
+        "mean": 18.8,
+        "max": 24.7,
+        "min": 12.9,
+        "std": 5.899999999999999
+      },
+      "memory_usage_mb": {
+        "mean": 828.720703125,
+        "max": 844.2265625,
+        "min": 813.21484375,
+        "std": 15.505859375
+      },
+      "memory_delta_mb": -19.94140625,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 7,
+      "timestamp": "2026-02-24T05:54:31.848523",
+      "success": false,
+      "elapsed_seconds": 1.3311750888824463,
+      "cpu_usage_percent": {
+        "mean": 24.349999999999998,
+        "max": 36.8,
+        "min": 11.9,
+        "std": 12.449999999999998
+      },
+      "memory_usage_mb": {
+        "mean": 824.408203125,
+        "max": 851.36328125,
+        "min": 797.453125,
+        "std": 26.955078125
+      },
+      "memory_delta_mb": -19.3984375,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 8,
+      "timestamp": "2026-02-24T05:54:35.043505",
+      "success": false,
+      "elapsed_seconds": 1.185953140258789,
+      "cpu_usage_percent": {
+        "mean": 74.1,
+        "max": 74.1,
+        "min": 74.1,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 797.27734375,
+        "max": 797.27734375,
+        "min": 797.27734375,
+        "std": 0.0
+      },
+      "memory_delta_mb": 44.1875,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 9,
+      "timestamp": "2026-02-24T05:54:38.258109",
+      "success": false,
+      "elapsed_seconds": 1.2061333656311035,
+      "cpu_usage_percent": {
+        "mean": 66.7,
+        "max": 66.7,
+        "min": 66.7,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 827.234375,
+        "max": 827.234375,
+        "min": 827.234375,
+        "std": 0.0
+      },
+      "memory_delta_mb": -7.31640625,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    },
+    {
+      "run_number": 10,
+      "timestamp": "2026-02-24T05:54:41.473973",
+      "success": false,
+      "elapsed_seconds": 1.2004199028015137,
+      "cpu_usage_percent": {
+        "mean": 62.3,
+        "max": 62.3,
+        "min": 62.3,
+        "std": 0.0
+      },
+      "memory_usage_mb": {
+        "mean": 812.76953125,
+        "max": 812.76953125,
+        "min": 812.76953125,
+        "std": 0.0
+      },
+      "memory_delta_mb": -34.9375,
+      "return_code": 1,
+      "stdout_lines": 2,
+      "stderr_present": true
+    }
+  ],
+  "system_info": {
+    "cpu_count": 8,
+    "memory_total_gb": 7.750701904296875,
+    "memory_available_gb": 6.992694854736328,
+    "platform": "aarch64"
+  }
+}

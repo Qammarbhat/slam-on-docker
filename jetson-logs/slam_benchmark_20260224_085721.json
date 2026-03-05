@@ -1,0 +1,57 @@
+{
+  "run_id": "20260224_085721",
+  "script": "/app/slam/Graph-SLAM/2d_lidar_slam/src/main_clf.py",
+  "data_file": "/app/slam/Graph-SLAM/2d_lidar_slam/data/intel.clf",
+  "runs": [
+    {
+      "run_number": 1,
+      "timestamp": "2026-02-24T08:57:26.031805",
+      "success": true,
+      "elapsed_seconds": 4.924901008605957,
+      "cpu_usage_percent": {
+        "mean": 23.1,
+        "max": 87.2,
+        "min": 7.1,
+        "std": 25.787448497282547
+      },
+      "memory_usage_mb": {
+        "mean": 837.0419921875,
+        "max": 935.74609375,
+        "min": 767.73828125,
+        "std": 58.97001796990597
+      },
+      "memory_delta_mb": 26.625,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    },
+    {
+      "run_number": 2,
+      "timestamp": "2026-02-24T08:57:30.780374",
+      "success": true,
+      "elapsed_seconds": 2.7322428226470947,
+      "cpu_usage_percent": {
+        "mean": 25.525,
+        "max": 68.7,
+        "min": 8.3,
+        "std": 24.990435670472014
+      },
+      "memory_usage_mb": {
+        "mean": 887.1123046875,
+        "max": 935.38671875,
+        "min": 794.20703125,
+        "std": 56.015935290978874
+      },
+      "memory_delta_mb": -1.33203125,
+      "return_code": 0,
+      "stdout_lines": 8,
+      "stderr_present": true
+    }
+  ],
+  "system_info": {
+    "cpu_count": 8,
+    "memory_total_gb": 7.750701904296875,
+    "memory_available_gb": 7.011650085449219,
+    "platform": "aarch64"
+  }
+}
